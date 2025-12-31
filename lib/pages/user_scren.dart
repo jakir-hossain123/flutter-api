@@ -27,8 +27,15 @@ class UserScren extends StatelessWidget {
               itemCount: user.length,
                 itemBuilder: (context, index){
                 return ListTile(
-                  title: Text(user[index].name),
-                  subtitle: Text(user[index].email),
+                  title: Text('Name: ${user[index].name}'),
+                  subtitle: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text('email:${user[index].email}'),
+                      Text('username: ${user[index].username}'),
+                      Text('Phone Number :${user[index].phone}')
+                    ],
+                  ),
                 );
                 }
             );
